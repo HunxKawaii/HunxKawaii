@@ -1,4 +1,4 @@
-🐺
+🐺💜
 
 。 Heyaa , call me Hunx - Hũn 。 ෆ  Kedamono`s obsessed  ^o^
                          

@@ -2,7 +2,7 @@
         。 Heyaa , call me Hunx - Hũn 。
                           
    ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ                      
- 私のプロフィールへようこそ。
+  . 私のプロフィールへようこそ。
    
  ^-< ꒰ঌᩚ  Dont coppy my skin or smth ໒꒱⋆. 𐙚 ꉔ+ꁝ.
   

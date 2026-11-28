@@ -4,16 +4,16 @@
    
  ^-< ꒰ঌᩚ  Dont coppy my skin or smth ໒꒱⋆. 𐙚 ꉔ+ꁝ.
  
-. Always afk . sorry for ignoring you. jst w2i me .
+. -Always afk . sorry for ignoring you .  W2i me . 𐙚 
 
- .‎ꫂ᭪݁    Comf for c+h - int   ‎ꫂ᭪݁ . 
+ .‎ꫂ᭪݁    Comf for c+h - int  . Dni with toxic people ‎ꫂ᭪݁ . 
 
- // I don’t want to say anything harsh to you .  I’m not sure how to offer comfort. //(┬┬﹏┬┬)
+ // I dont want to say anything harsh to you .  Im not sure how to offer comfort.┬┬﹏┬┬ 𐙚
   
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
- . 私は自分が嫌いだ。.
+ .-   私は自分が嫌いだ  -。.𐙚
   
-  -  こんにちは、良い一日を！！ ily -
+  -  こんにちは、良い一日を！！ ily -𐙚
                                      
  <img width="1199" height="800" alt="image" src="https://github.com/user-attachments/assets/ec747e25-88e3-42b3-87b0-1429e284749c" />
 

@@ -1,7 +1,7 @@
 🐺🐰
-                   。  Call me Hunx - Hũn 。
-                           
-   私のプロフィールへようこそ。『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー
+        。 Heyaa , call me Hunx - Hũn 。
+                          
+   私のプロフィールへようこそ。
    
  ^-< ꒰ঌᩚ  Dont coppy my skin or smth ໒꒱⋆. 𐙚 ꉔ+ꁝ.
   
@@ -14,7 +14,7 @@
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
  .-   私は自分が嫌いだ  -。.𐙚
   
-  -  こんにちは、良い一日を！！ ily -𐙚 
+ -. 『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー  こんにちは、. 良い一日を！！ ily -𐙚 
                                      
  <img width="1199" height="800" alt="image" src="https://github.com/user-attachments/assets/ec747e25-88e3-42b3-87b0-1429e284749c" />
 

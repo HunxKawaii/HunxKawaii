@@ -13,7 +13,7 @@
  // I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚
 
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
- .-   私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱
+ .-   私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ
   
  -. 『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー  こんにちは、. 良い一日を！！ ily -𐙚 ꒰ᐢ. .ᐢ꒱
                                      

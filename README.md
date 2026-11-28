@@ -1,16 +1,17 @@
-🐺🐰
-        。 Heyaa , call me Hunx - Hũn 。 ෆ  Kedamono`s obsessed  ^o^
+🐺
+
+。 Heyaa , call me Hunx - Hũn 。 ෆ  Kedamono`s obsessed  ^o^
                          
    ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ                      
-  .꒰ᐢ. .ᐢ꒱. 私のプロフィールへようこそ。.꒰ᐢ. .ᐢ꒱
+  .꒰ᐢ. .ᐢ꒱.  私のプロフィールへようこそ。 .꒰ᐢ. .ᐢ꒱
   
    .‎ꫂ᭪݁    Comf for c+h - int freely  . Dni with toxic people  ‎ꫂ᭪݁ . 
    
- ^-< ꒰ঌᩚ  Anyways dont you coppy my skin or sm1  ໒꒱⋆. 𐙚 ꉔ+ꁝ.
+  ^-< ꒰ঌᩚ  Anyways dont coppy my skin or sm1  ໒꒱⋆. 𐙚 ꉔ+ꁝ.
   
-. - Always afk . sorry for ignoring you .  W2i me . 𐙚  
+  . - Always afk . sorry for ignoring you .  W2i me . 𐙚  
 
- // I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚
+   // I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚
 
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
  .-   私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ

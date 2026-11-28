@@ -3,12 +3,12 @@
                          
    ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ                      
   .꒰ᐢ. .ᐢ꒱. 私のプロフィールへようこそ。.꒰ᐢ. .ᐢ꒱
+  
+   .‎ꫂ᭪݁    Comf for c+h - int freely  . Dni with toxic people ‎ꫂ᭪݁ . 
    
  ^-< ꒰ঌᩚ  Dont coppy my skin or smth ໒꒱⋆. 𐙚 ꉔ+ꁝ.
   
-. - Always afk . sorry for ignoring you .  W2i me . 𐙚 
-
- .‎ꫂ᭪݁    Comf for c+h - int  . Dni with toxic people ‎ꫂ᭪݁ . 
+. - Always afk . sorry for ignoring you .  W2i me . 𐙚  
 
  // I dont want to say anything harsh to you .  Im not sure how to offer comfort.┬┬﹏┬┬ 𐙚
   

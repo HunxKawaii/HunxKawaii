@@ -2,7 +2,7 @@
         。 Heyaa , call me Hunx - Hũn 。 ෆ  Kedamono`s obsession  ^o^
                          
    ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ                      
-  . 私のプロフィールへようこそ。
+  .꒰ᐢ. .ᐢ꒱. 私のプロフィールへようこそ。.꒰ᐢ. .ᐢ꒱
    
  ^-< ꒰ঌᩚ  Dont coppy my skin or smth ໒꒱⋆. 𐙚 ꉔ+ꁝ.
   

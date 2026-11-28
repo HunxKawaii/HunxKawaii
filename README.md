@@ -17,5 +17,5 @@
   
  -. 『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー  こんにちは、. 良い一日を！！ ily -𐙚 ꒰ᐢ. .ᐢ꒱
                                      
- <img width="1199" height="800" alt="image" src="https://github.com/user-attachments/assets/ec747e25-88e3-42b3-87b0-1429e284749c" />
+ <img width="840" height="436" alt="image" src="https://github.com/user-attachments/assets/7c4c48a0-3d38-45f3-9f1f-ccbcee610788" />
 

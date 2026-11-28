@@ -1,10 +1,11 @@
 🐺🐰
-
+                   。  Call me Hunx - Hũn 。
+                           
    私のプロフィールへようこそ。『Popee the Performer』が大好きです。
    
  ^-< ꒰ঌᩚ  Dont coppy my skin or smth ໒꒱⋆. 𐙚 ꉔ+ꁝ.
- 
-. -Always afk . sorry for ignoring you .  W2i me . 𐙚 
+  
+. - Always afk . sorry for ignoring you .  W2i me . 𐙚 
 
  .‎ꫂ᭪݁    Comf for c+h - int  . Dni with toxic people ‎ꫂ᭪݁ . 
 

@@ -1,4 +1,4 @@
-🐺💜
+🐺💜 ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ
 
 。 Heyaa , call me Hunx - Hũn 。 ෆ  Kedamono`s obsessed  ^o^
                                               
@@ -12,7 +12,7 @@
 
    // I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚
 
-  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ
+  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
   
  .-   私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ
   

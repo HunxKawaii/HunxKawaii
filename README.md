@@ -1,6 +1,7 @@
 🐺🐰
-        。 Heyaa , call me Hunx - Hũn 。
-                          
+        。 Heyaa , call me Hunx - Hũn 。 ෆ  Kedamono`s obsession  ^o^
+ ꒰ᐢ. .ᐢ꒱
+                         
    ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ                      
   . 私のプロフィールへようこそ。
    

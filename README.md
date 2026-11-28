@@ -1,6 +1,5 @@
-🐺💜 ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ . .
 
-。 Heyaa ' call me Hunx - Hũn 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed  ^o^ . .
+。 Heyaa ' Call me Hunx - Hũn 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed  ^o^ . .
                                               
   .  𐙚  . 私のプロフィールへようこそ。 . . ꒰ᐢ. .ᐢ꒱  . .
   
@@ -10,7 +9,7 @@
   
   .  𐙚  . Always afk . sorry for ignoring you .  W2i me . 𐙚  ´ ꒳ ` . . 
 
-   //  .I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
+   //  . I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
 
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
   

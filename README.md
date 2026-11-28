@@ -15,4 +15,5 @@
   
   -  こんにちは、良い一日を！！ ily -
                                      
- <img width="851" height="669" alt="image" src="https://github.com/user-attachments/assets/e1c47729-569e-4268-9208-bd3a5917dfe9" />
+ <img width="1199" height="800" alt="image" src="https://github.com/user-attachments/assets/ec747e25-88e3-42b3-87b0-1429e284749c" />
+

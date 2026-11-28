@@ -1,8 +1,7 @@
 🐺💜
 
 。 Heyaa , call me Hunx - Hũn 。 ෆ  Kedamono`s obsessed  ^o^
-                         
-   ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ                      
+                                              
   .꒰ᐢ. .ᐢ꒱.  私のプロフィールへようこそ。 .꒰ᐢ. .ᐢ꒱
   
    .‎ꫂ᭪݁    Comf for c+h - int freely  . Dni with toxic people  ‎ꫂ᭪݁ . 
@@ -13,7 +12,8 @@
 
    // I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚
 
-  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
+  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ
+  
  .-   私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ
   
  -. 『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー  こんにちは、. 良い一日を！！ ily -𐙚 ꒰ᐢ. .ᐢ꒱

@@ -1,12 +1,12 @@
 🐺💜 ♡  ෆ  ෆ ෆ  ෆ ෆෆ ෆ . .
 
-。 Heyaa ' call me Hunx - Hũn 。 ෆ  Kedamono`s obsessed  ^o^ . .
+。 Heyaa ' call me Hunx - Hũn 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed  ^o^ . .
                                               
   .  𐙚  . 私のプロフィールへようこそ。 . . ꒰ᐢ. .ᐢ꒱  . .
   
    . ‎ꫂ᭪݁   . Comf for c+h - int freely  . Dni with toxic people  ‎ꫂ᭪݁ . .
-   
-  ^-< ꒰ঌᩚ .  Anyways dont coppy my skin or sm1  ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ Birth 11-6 ‎. Im minor . .
+  
+  ^-< .  Anyways dont coppy my skin or sm1  ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ Birth 11-6 ‎. Im minor . .
   
   .  𐙚  . Always afk . sorry for ignoring you .  W2i me . 𐙚  ´ ꒳ ` . . 
 

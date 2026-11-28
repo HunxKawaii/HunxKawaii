@@ -1,7 +1,7 @@
     🐺
 
    こんにちは、良い一日を！！    
-  <img width="900" height="800" alt="image" src="https://github.com/user-attachments/assets/ec7769ed-18d4-4cd8-897d-b4123242b3e4" />
+  <img width="600" height="700" alt="image" src="https://github.com/user-attachments/assets/ec7769ed-18d4-4cd8-897d-b4123242b3e4" />
                                                               ‎ꫂ᭪݁
                                                   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
                                      私のプロフィールへようこそ。『Popee the Performer』が大好きです

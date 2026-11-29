@@ -8,7 +8,7 @@
   
   .  𐙚  .  Dni with toxic people  ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 
-   //  . Always afk . Sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
+   //  . Always Afk / Oftb . Sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
 
    ;v.  I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
     

@@ -3,17 +3,17 @@
        
 。 Heyaa ' Call me Hunx - Hũn 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed ^o^ . .🐺💜 ♡  ෆ  ෆ ෆ  ෆ ෆ
                                               
-   . ‎ꫂ᭪݁   . Comf for c+h - int freely . . Dni with toxic people  ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
+   . ‎ꫂ᭪݁   . Comf for c+h - int freely . . Anyways dont coppy my skin or sm1  . ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
   
-  ^-< .  Anyways dont coppy my skin or sm1  ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁  . Birth 11-6 ‎. Im minor . .
+  ^-< .   . Birth 11-6 ‎. Im minor . .
   
-  .  𐙚  . Always afk . sorry for ignoring you .  W2i me . 𐙚  ´ ꒳ ` . . 
+  .  𐙚  .  Dni with toxic people  ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 
-   //  . I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
+   //  . Always afk . sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
 
-  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌
-  
- .-   
+   ;v.  I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
+    
+  ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌  
     
 私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ . .
  -.  .『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー  こんにちは、. 良い一日を！！ ily -𐙚 ꒰ᐢ. .ᐢ꒱ . .                                     

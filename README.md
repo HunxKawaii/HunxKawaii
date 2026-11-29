@@ -5,11 +5,11 @@
                                               
    . ‎ꫂ᭪݁   . Comf for c+h - int freely . . Anyways dont coppy my skin or sm1  . ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
   
-  ^-< .   . Birth 11-6 ‎. Im minor . .
+  ^-< .   . Birth 11-6 ‎. minor . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . Berrisexual ; me -. ꫂ᭪݁
   
   .  𐙚  .  Dni with toxic people  ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 
-   //  . Always afk . sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
+   //  . Always afk . Sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
 
    ;v.  I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
     

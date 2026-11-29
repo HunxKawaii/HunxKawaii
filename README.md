@@ -3,7 +3,7 @@
                                               
   .  𐙚  . 私のプロフィールへようこそ。 . . ꒰ᐢ. .ᐢ꒱  . .
   
-   . ‎ꫂ᭪݁   . Comf for c+h - int freely  . Dni with toxic people  ‎ꫂ᭪݁ . . Can roleplay but don't overdo it .
+   . ‎ꫂ᭪݁   . Comf for c+h - int freely . . Dni with toxic people  ‎ꫂ᭪݁ . .Any ships can roleplay but don't overdo it .
   
   ^-< .  Anyways dont coppy my skin or sm1  ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁  . Birth 11-6 ‎. Im minor . .
   

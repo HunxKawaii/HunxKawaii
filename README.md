@@ -6,7 +6,7 @@
   
   ^-< .   . Birth 11-6 ‎. Minor - Little girl . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . + Berrisexual : me -.   ꫂ᭪݁
   
-  .  𐙚  .  Dni with toxic people  ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
+  .  𐙚  .  DNI with mean people  ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 
    //  . Always Afk / Oftab . Sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
 

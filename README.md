@@ -2,9 +2,9 @@
        
 。 Heyaa ' Call me Hunx - Hũn 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed ^o^ . .🐺💜 ♡  ෆ  ෆ ෆ  ෆ ෆ
                                               
-   . ‎ꫂ᭪݁   . Comf for c+h - int freely . . Anyways dont coppy my skin or sm1  . ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
+   . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont coppy my skin or sm1  . ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
   
-  ^-< .   . Birth 11-6 ‎. Minor - Little girl . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . Berrisexual ; me -.   ꫂ᭪݁
+  ^-< .   . Birth 11-6 ‎. Minor - Little girl . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . + Berrisexual : me -.   ꫂ᭪݁
   
   .  𐙚  .  Dni with toxic people  ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 

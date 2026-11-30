@@ -1,16 +1,16 @@
 .   𐙚  . 私のプロフィールへようこそ。 . . ꒰ᐢ. .ᐢ꒱  . .
        
 。 Heyaa ' Call me Hunx - Hũn 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed ^o^ . .🐺💜 ♡  ෆ  ෆ ෆ  ෆ ෆ
-                                              
-   . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont coppy my skin or sm1  . ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
-  
-  ^-< .   . Birth 11-6 ‎. Minor - Little girl . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . + Berrisexual : me -.   ꫂ᭪݁
-  
-  .  𐙚  .  DNI with mean people . Wrong behavior, I'll block   ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 
-   //  . Always Afk / Oftab . Sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
+^-< .   . Birth 11-6 ‎. Minor - Little girl . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . + Berrisexual : me -.   ꫂ᭪݁ 
+       
+ . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont COPPY/INSPO my skin or sm1  . ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
+ 
+ .  𐙚  .  DNI with mean people . Wrong behavior, I'll block   ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 
-   ;v.  I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
+//  . Always Afk / Oftab . Sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
+
+;v.  I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
     
   ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌  
     

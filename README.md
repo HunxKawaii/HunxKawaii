@@ -4,7 +4,7 @@
 
 ^-< .   . Birth 11-6 ‎. Minor - Little girl . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . + Berrisexual : me -.   ꫂ᭪݁ 
        
- . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont COPPY/INSPO my skin or sm1  . ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
+ . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont COPPY/INSPO my skin or sm1  . Asking to get ideas ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
  
  .  𐙚  .  DNI with mean people . Wrong behavior, I'll block   ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 

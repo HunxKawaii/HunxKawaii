@@ -2,7 +2,7 @@
        
 。 Heyaa ' Call me Hunx - Hũn 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed ^o^ . .🐺💜 ♡  ෆ  ෆ ෆ  ෆ ෆ
 
-^-< .   . Birth 11-6 ‎. Minor - Little girl . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . + Berrisexual : me -.   ꫂ᭪݁ 
+^-< .   . Birth 11-6 ‎. Minor 11yor - Little girl . . ꜱᴇxᴜᴀʟɪᴛʏ ; Bisexual . + Berrisexual : me -.   ꫂ᭪݁ 
        
  . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont COPPY/INSPO my skin or sm1  . Asking to get ideas ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
  

@@ -7,7 +7,7 @@
  
 。 𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block  ┬┬﹏┬┬  ‎ꫂ᭪݁ . 
 
-。  𐙚  . Any ships can roleplay but dont overdo it .໒꒱⋆. ‎ꫂ᭪݁
+。  𐙚  . Anyships unless i put DNI . Anyships can roleplay but dont overdo it .໒꒱⋆. ‎ꫂ᭪݁
  
 。  .𐙚 .  𐙚 . . pfp not mine from pin .  𐙚˘◡˘ෆ   
 

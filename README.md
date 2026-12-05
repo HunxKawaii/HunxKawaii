@@ -1,15 +1,15 @@
     
 。 Heyaa '  。 ෆ  ꒰ঌᩚ Kedamono`s obsessed ^o^ . . ♡  ෆ  ෆ ෆ  ෆ ෆ
 
-^-< .   . Birth 11-6 ‎. Minor 11yor - SHE/THEM . . ꜱᴇxᴜᴀʟɪᴛʏ ; . + Berrisexual .‎ꫂ᭪݁ 
-       
- . ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r any1  >_>. Asking to get ideas ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
+。-< .   . Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Sx2/so1 .‎ꫂ᭪݁ ෆ
+    
+。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r any1  >_>. Asking to get ideas  𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
  
- .  𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block ‎ꫂ᭪݁ . . 
+。 𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block  ┬┬﹏┬┬  ‎ꫂ᭪݁ . 
 
- .  𐙚  . Any ships can roleplay bt dont overdo it . ‎ꫂ᭪݁
+。  𐙚  . Any ships can roleplay but dont overdo it .໒꒱⋆. ‎ꫂ᭪݁
  
-.  .𐙚 .  ┬┬﹏┬┬ 𐙚 . . pfp not mine from pin .  𐙚˘◡˘   
+。  .𐙚 .  𐙚 . . pfp not mine from pin .  𐙚˘◡˘ෆ   
 
  ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━ 
     

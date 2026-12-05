@@ -3,11 +3,11 @@
 
 ^-< .   . Birth 11-6 ‎. Minor 11yor - SHE/THEM . . ꜱᴇxᴜᴀʟɪᴛʏ ; . + Berrisexual .‎ꫂ᭪݁ 
        
- . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont COPPY/INSPO my skin r any1   𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
+ . ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r any1  >_>. Asking to get ideas ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
  
- .  𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block   ‎ꫂ᭪݁ . . 
+ .  𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block ‎ꫂ᭪݁ . . 
 
- .  𐙚  .Any ships can roleplay bt dont overdo it . ‎ꫂ᭪݁
+ .  𐙚  . Any ships can roleplay bt dont overdo it . ‎ꫂ᭪݁
  
 .  .𐙚 .  ┬┬﹏┬┬ 𐙚 . . pfp not mine from pin .  𐙚˘◡˘   
 

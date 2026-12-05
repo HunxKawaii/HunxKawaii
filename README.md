@@ -9,7 +9,7 @@
  
 //  . Always . Sudden Afk / Oftab ..  W2i  . 𐙚 .´ ꒳ `  .
 
-;v.  . ┬┬﹏┬┬ 𐙚 . . pfp not mine
+;v.  . ┬┬﹏┬┬ 𐙚 . . pfp not mine from pin
     
  ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━ 
     

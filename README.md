@@ -1,15 +1,15 @@
     
-。 Heyaa ' Call me Hunx - Hũn 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed ^o^ . . ♡  ෆ  ෆ ෆ  ෆ ෆ
+。 Heyaa '  。 ෆ  ꒰ঌᩚ Kedamono`s obsessed ^o^ . . ♡  ෆ  ෆ ෆ  ෆ ෆ
 
 ^-< .   . Birth 11-6 ‎. Minor 11yor - SHE/THEM . . ꜱᴇxᴜᴀʟɪᴛʏ ; . + Berrisexual .‎ꫂ᭪݁ 
        
- . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont COPPY/INSPO my skin or sm1  . Asking to get ideas ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
+ . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont COPPY/INSPO my skin r sm1  . Asking to get ideas ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
  
- .  𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block   ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
+ .  𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block   ‎ꫂ᭪݁ . . Any ships can roleplay bt dont overdo it . ‎ꫂ᭪݁
+ 
+//  . Always . Sudden Afk / Oftab ..  W2i  . 𐙚 .´ ꒳ `  .
 
-//  . Always Afk / Oftab . Sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
-
-;v.  I dont want to say anything harsh to u .  Im not sure how to offer comf . ┬┬﹏┬┬ 𐙚 . .
+;v.  . ┬┬﹏┬┬ 𐙚 . . pfp not mine
     
  ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━ 
     

@@ -3,7 +3,7 @@
 
 。-< .   . Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Sx2/so1 .‎ꫂ᭪݁ ෆ
     
-。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r any1  >_>. Asking to get ideas  𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
+。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r any1  >_>. Asking to get ideas  𐙚  
  
 。 𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block  ┬┬﹏┬┬  ‎ꫂ᭪݁ . 
 

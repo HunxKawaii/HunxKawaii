@@ -5,7 +5,7 @@
        
  . ‎ꫂ᭪݁   . Comf 4 c+h - int freely >_> . Anyways dont COPPY/INSPO my skin or sm1  . Asking to get ideas ໒꒱⋆. 𐙚 ꉔ+ꁝ . ‎ꫂ᭪݁ 
  
- .  𐙚  .  DNI with mean people . Wrong behavior, I'll block   ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
+ .  𐙚  .  DNI with mean people . Uncomf wrong behavior, I'll block   ‎ꫂ᭪݁ . . Any ships can roleplay but don't overdo it . ‎ꫂ᭪݁
 
 //  . Always Afk / Oftab . Sorry for ignoring you .  W2i me . 𐙚 .´ ꒳ `  .
 

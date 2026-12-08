@@ -1,9 +1,10 @@
     
-。 Heyaa '  。 ෆ  ꒰ঌᩚ Kedamono`s obsessed . Veeronicas`s lover ^o^ . . ♡  ෆ  ෆ ෆ  ෆ ෆ
+。' Heyya 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed .ꫂ᭪݁ Veeronica belove 4 me ^o^ . . ♡  ෆ  ෆ ෆ  ෆ ෆ<img width="10" height="30" alt="image" src="https://github.com/user-attachments/assets/d723e360-e902-4aae-bf83-1b225b5e0ddc" />
+
 
 。-< .   . Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Sx2/so1 .‎ꫂ᭪݁ ෆ
     
-。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r any1  >_>. Asking to get ideas .໒꒱⋆ 𐙚  
+。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r sm1 >_>. Asking to get ideas .໒꒱⋆ 𐙚  
  
 。 𐙚  .  DNI with mean people . DNI ships allvee unless botboard ,(helperbotxveeronica) ,   ‎ꫂ᭪݁ . 
 

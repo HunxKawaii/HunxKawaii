@@ -1,5 +1,5 @@
     
-。 Heyaa '  。 ෆ  ꒰ঌᩚ Kedamono`s obsessed ^o^ . . ♡  ෆ  ෆ ෆ  ෆ ෆ
+。 Heyaa '  。 ෆ  ꒰ঌᩚ Kedamono`s obsessed . Veeronicas`s lover ^o^ . . ♡  ෆ  ෆ ෆ  ෆ ෆ
 
 。-< .   . Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Sx2/so1 .‎ꫂ᭪݁ ෆ
     

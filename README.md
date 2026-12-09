@@ -5,7 +5,7 @@
     
 。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas .໒꒱⋆ 𐙚  
  
-。 𐙚  .  DNI with mean people . DNI ships allvee unless helperboard ,(helperbotxveeronica) ᾦ ‎ꫂ᭪݁ . 
+。 𐙚  .   DNI ships allvee unless helperboard ,(helperbotxveeronica) ᾦ ‎ꫂ᭪݁ . 
 
 。  𐙚  . Anyships unless i put DNI . Rspect Ships . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁
  

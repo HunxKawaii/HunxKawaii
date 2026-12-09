@@ -16,5 +16,5 @@
 ᾦ 私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ . ily -𐙚 ꒰ᐢ. .ᐢ꒱ . .  
 
  ᾦ.  .『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー  こんにちは、. 良い一日を！！ ┬┬﹏┬┬                                   
- <img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/a0941810-00cb-4381-8ccf-416f469cc3f2" />
+ <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/a0941810-00cb-4381-8ccf-416f469cc3f2" />
 

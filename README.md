@@ -1,5 +1,4 @@
- <img width="150" height="150" alt="image" src="https://github.com/user-attachments/assets/d723e360-e902-4aae-bf83-1b225b5e0ddc" />
- 
+
 。' Heyya 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed .ꫂ᭪݁ Veeronica belover 4 me ^o^ . . ♡  ෆ  ෆ ෆ  ෆ 
 
 。-< .   . Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Sx2/so1 .‎ꫂ᭪݁ ෆ
@@ -17,5 +16,5 @@
 ᾦ 私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ . ily -𐙚 ꒰ᐢ. .ᐢ꒱ . .  
 
  ᾦ.  .『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー  こんにちは、. 良い一日を！！ ┬┬﹏┬┬                                   
- <img width="840" height="436" alt="image" src="https://github.com/user-attachments/assets/7c4c48a0-3d38-45f3-9f1f-ccbcee610788" />
+ <img width="736" height="736" alt="image" src="https://github.com/user-attachments/assets/a0941810-00cb-4381-8ccf-416f469cc3f2" />
 

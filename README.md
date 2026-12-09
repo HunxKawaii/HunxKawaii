@@ -9,7 +9,7 @@
 
 。  𐙚  . Anyships unless i put DNI . Rspect Ships . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁
  
-。  .𐙚 .  𐙚 . . pfp not mine from pin .  𐙚˘◡˘ෆ   
+。  .𐙚 .  𐙚 . . pfp not mine from pin .  𐙚˘◡˘ෆ   fv yu narukami
 
  ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━ 
     

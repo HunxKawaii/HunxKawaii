@@ -7,7 +7,7 @@
     
 。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas .໒꒱⋆ 𐙚  
 
-。  𐙚  .. Rspect Ships. DNI allvee unless helperboard ,(helperbotxveeronica)^
+。  𐙚  .. Rspect Ships BUT DNI allvee unless helperboard ,(helperbotxveeronica)^
  
 。  .𐙚 .  𐙚 . . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁pfp not mine from pin .  𐙚˘◡˘ෆ  
 

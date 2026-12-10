@@ -1,13 +1,13 @@
 
 。' Heyya 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed .ꫂ᭪݁ Veeronica belover 4 me ^o^ . . ♡  ෆ  ෆ ෆ  ෆ 
 
-。-< .  Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Sx2/so1 .‎ꫂ᭪݁ ෆ
+。-< .  Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Sx2/so1 .‎ I often say unpleasant things 2 u dc .𐙚
 
  。 𐙚  . ⌞𝘉𝘪𝘢𝘴⌝ 𐙚Yosuke Hanamura.𐙚.Randal ivory.𐙚.Veeronica/Noob.𐙚.Bobette Carolynne..⌝ 𐙚  
     
 。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas .໒꒱⋆ 𐙚  
 
-。  𐙚  .. Rspect Ships BUT DNI allvee unless helperboard ,(helperbotxveeronica)^
+。  𐙚  .. Rspect Ships BUT DNI allvee unless helperboard ,(helperbotxveeronica)ෆ ૮ ˶ˆ꒳ˆ˵ ა
  
 。  .𐙚 .  𐙚 . . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁pfp not mine from pin .  𐙚˘◡˘ෆ  
 

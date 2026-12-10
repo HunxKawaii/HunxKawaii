@@ -3,7 +3,7 @@
 
 。-< .  Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Sx2/so1 .‎ꫂ᭪݁ ෆ
 
- 。 𐙚  . ⌞𝘉𝘪𝘢𝘴⌝ 𐙚Yosuke Hanamura.𐙚.Randal ivory.𐙚.Veeronica/Noob.𐙚.Bobette.⌝ 𐙚  
+ 。 𐙚  . ⌞𝘉𝘪𝘢𝘴⌝ 𐙚Yosuke Hanamura.𐙚.Randal ivory.𐙚.Veeronica/Noob.𐙚.Bobette Carolynne..⌝ 𐙚  
     
 。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas .໒꒱⋆ 𐙚  
 

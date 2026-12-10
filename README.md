@@ -5,11 +5,11 @@
     
 。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas .໒꒱⋆ 𐙚  
  
-。 𐙚  .   DNI ships allvee unless helperboard ,(helperbotxveeronica)^ω^ ᾦ ‎ꫂ᭪݁ . 
+。 𐙚  .   
 
-。  𐙚  . Anyships unless i put DNI . Rspect Ships . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁
+。  𐙚  .. Rspect Ships. DNI allvee unless helperboard ,(helperbotxveeronica)^
  
-。  .𐙚 .  𐙚 . . pfp not mine from pin .  𐙚˘◡˘ෆ   fv yu narukami
+。  .𐙚 .  𐙚 . . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁pfp not mine from pin .  𐙚˘◡˘ෆ  
 
  ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━ 
     

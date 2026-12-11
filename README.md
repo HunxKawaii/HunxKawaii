@@ -1,7 +1,7 @@
 
 。' Heyya 。 ෆ  ꒰ঌᩚ Kedamono`s obsessed .ꫂ᭪݁ Veeronica belover 4 me ^o^ . . ♡  ෆ  ෆ ෆ  ෆ 
 
-。-< .  Birth 11-6 ‎. 11yo . She/Them . Berrisexual .‎ꫂ᭪݁ Ennegram Sx2/so1 .‎ I smtime say unpleasant things 2 u dc.𐙚
+。-< .  Birth 11-6 ‎. . She/Them . Berrisexual .‎ꫂ᭪݁ Ennegram Sx2/so1 .‎ I smtime say unpleasant things 2 u dc.𐙚
 
  。 𐙚  . ⌞𝘉𝘪𝘢𝘴⌝ 𐙚 Yosuke Hanamura .𐙚. Randal ivory .𐙚. Veeronica/Noob. 𐙚. Bobette Carolynne.. ⌝ 𐙚  
     

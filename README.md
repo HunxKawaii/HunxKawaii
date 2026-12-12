@@ -10,8 +10,8 @@
 。  𐙚  .. Rspect Ships BUT DNI allvee unless helperboard ,(helperbotxveeronica)ෆ ૮ ˶ˆ꒳ˆ˵ ა
  
 。  .𐙚 .  𐙚 . . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁ pfp not mine from pin .  𐙚˘◡˘ෆ 
-
-  zyo.lol
+  https:zyo.lol
+  
  ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━ 
     
 ᾦ 私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ . ily -𐙚 ꒰ᐢ. .ᐢ꒱ . .   —͟͟͞͞—͟͟͞͞★—͟͟͞͞—͟͟͞͞—͟͟͞͞—͟͟͞͞    

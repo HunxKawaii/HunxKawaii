@@ -11,7 +11,7 @@
  
 。  .𐙚 .  𐙚 . . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁ pfp not mine from pin .  𐙚˘◡˘ෆ 
 
- [Click here ♡](LINK_CUA_BAN)
+ [Click here ♡](https://zyo.lol/phanthanhtrung)
   
  ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━ 
     

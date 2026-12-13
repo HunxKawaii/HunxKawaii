@@ -1,5 +1,5 @@
 
-。' Heyya 。 ෆ  ꒰ঌᩚ Randal`s abuser.ꫂ᭪݁ Veeronica is mine daughter ^o^ . . ♡  ෆ 
+。' Heyya 。 ෆ  ꒰ঌᩚ Randal`s abuser.ꫂ᭪݁ Veeronica is my daughter ^o^ . . ♡  ෆ 
 
 。-< .  Birth 11-6 ‎. . She/Them . Berrisexual .‎ꫂ᭪݁ Ennegram Sx2/so1 .‎ I smtime say unpleasant things 2 u dc.𐙚
 

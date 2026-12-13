@@ -11,7 +11,7 @@
  
 。  .𐙚 .  𐙚 . . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁ pfp not mine from pin .  𐙚˘◡˘ෆ 
 
- .            [my zyo.lolˆ꒳ˆ ♡](https://zyo.lol/phanthanhtrung) [my share.pot˘◡˘ ♡](https://www.sharespotapp.com/hunxkawaii) 
+ .            [my zyo.lolˆ꒳ˆ ♡](https://zyo.lol/phanthanhtrung) n [my share.pot˘◡˘ ♡](https://www.sharespotapp.com/hunxkawaii) 
   
  ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━    
  .𐙚 良い一日を！！ ┬┬﹏┬┬ 

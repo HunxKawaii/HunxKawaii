@@ -13,10 +13,11 @@
 
  .            [my zyo.lolˆ꒳ˆ ♡](https://zyo.lol/phanthanhtrung)
   
- ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━ 
-    
-ᾦ 私は自分が嫌いだ  -。.𐙚 ꒰ᐢ. .ᐢ꒱ Kedanomo no kao wa ᐢ.ᐢ . ily -𐙚 ꒰ᐢ. .ᐢ꒱ . .   —͟͟͞͞—͟͟͞͞★—͟͟͞͞—͟͟͞͞—͟͟͞͞—͟͟͞͞    
+ ━━ ﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌ ━━    
+ .𐙚 良い一日を！！ ┬┬﹏┬┬ 
+ 
+ᾦ .𐙚 私は自分が嫌いだ -。.𐙚 ꒰ᐢ. .ᐢ꒱  ᐢ.ᐢ . ily -𐙚 ꒰ᐢ. .ᐢ꒱ . . —͟͟͞͞—͟͟͞͞★—͟͟͞͞—͟͟͞͞—͟͟͞͞—͟͟͞͞
+                            
+ <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/ef17c9df-8cb7-4e16-8c6a-018421001f00" />
 
- ᾦ.  .『Popee the Performer』が大好きです。ポピー・ザ・パフォーマー  こんにちは、. 良い一日を！！ ┬┬﹏┬┬                                   
- <img width="900" height="500" alt="image" src="https://github.com/user-attachments/assets/a0941810-00cb-4381-8ccf-416f469cc3f2" />
 

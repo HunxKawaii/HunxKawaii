@@ -3,7 +3,7 @@
 
 。-< .  Birth 11-6 ‎. . She/Them . Berrisexual .‎ꫂ᭪݁ Ennegram Sx2/so1 .‎ I smtime say unpleasant things 2 u dc!1.𐙚
 
- 。 𐙚  . ⌞Bias⌝ 𐙚 Yosuke Hanamura .𐙚. Randal ivory .𐙚. Veeronica/Noob. 𐙚. Bobette Carolynne.𐙚. Kedamono . ⌝ 𐙚  
+ 。 𐙚  . ⌞Bias⌝ 𐙚 Yosuke Hanamura .𐙚. All char from Ranfren.𐙚 Randal ivory .𐙚. Veeronica/Noob. 𐙚. Bobette Carolynne.𐙚. Kedamono . ⌝ 𐙚  
    
 。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas  .໒꒱⋆ 𐙚 ୨ৎ-   -`♡´-                  
 

@@ -5,7 +5,7 @@
 
 。  ‎ꫂ᭪݁  Anyships unless i put DNI ෆ ૮ ˶ˆ꒳ˆ˵ ა
    
-。 ‎ꫂ᭪݁   . . Anyways dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas  .໒꒱⋆ 𐙚 ୨ৎ-                
+。 ‎ꫂ᭪݁   . .Dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas  .໒꒱⋆ 𐙚 ୨ৎ-                
 
 。  .𐙚 .  𐙚 . . Uncomf wrong behavior, I'll block. ‎ꫂ᭪݁ pfp not mine from pin .  𐙚˘◡˘ෆ 
 

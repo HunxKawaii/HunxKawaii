@@ -3,7 +3,7 @@
 
 [my zyo.lolˆ꒳ˆ ♡](https://zyo.lol/phanthanhtrung) n [my share.pot˘◡˘ ♡](https://www.sharespotapp.com/hunxkawaii) .𐙚-`♡´-     
 
-。  ‎ꫂ᭪݁  Parents ; Randal x satoru ෆ ૮ ˶ˆ꒳ˆ˵ ა <img width="300" height="300" alt="image" src=https://i.pinimg.com/736x/f0/cc/98/f0cc98e15d61dc563f3cb89a1c364e5c.jpg /> 
+。  ‎ꫂ᭪݁  Parents ෆ ૮ ˶ˆ꒳ˆ˵ ა <img width="300" height="300" alt="image" src=https://i.pinimg.com/736x/f0/cc/98/f0cc98e15d61dc563f3cb89a1c364e5c.jpg /> 
    
 。 ‎ꫂ᭪݁   . .Dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas  .໒꒱⋆ 𐙚 ୨ৎ-                
 

@@ -1,9 +1,9 @@
 
-。'  ꒰ঌᩚ Randal`s abuser.ꫂ᭪݁ Veeronica is my daughter ^o^ . . ♡  ෆ 
+。'  ꒰ঌᩚ Randal`s abuser.ꫂ᭪݁ Parents ; Randal x satoru  ^o^ . . ♡  ෆ 
 
 [my zyo.lolˆ꒳ˆ ♡](https://zyo.lol/phanthanhtrung) n [my share.pot˘◡˘ ♡](https://www.sharespotapp.com/hunxkawaii) .𐙚-`♡´-     
 
-。  ‎ꫂ᭪݁  Anyships unless i put DNI ෆ ૮ ˶ˆ꒳ˆ˵ ა <img width="300" height="300" alt="image" src=https://media1.tenor.com/m/TzsyKcdrToAAAAAd/randal-ivory-randal.gif /> 
+。  ‎ꫂ᭪݁  Anyships unless i put DNI ෆ ૮ ˶ˆ꒳ˆ˵ ა <img width="300" height="300" alt="image" src=[https://media1.tenor.com/m/TzsyKcdrToAAAAAd/randal-ivory-randal.gif](https://media.tenor.com/wCJ_n5IuBCUAAAAM/ranfren-randal.gif) /> 
    
 。 ‎ꫂ᭪݁   . .Dont COPPY/INSPO my skin r sm1 >_>. Asking 2 get ideas  .໒꒱⋆ 𐙚 ୨ৎ-                
 
